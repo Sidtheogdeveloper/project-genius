@@ -1,0 +1,10 @@
+project_id = "jxmzwrnncerfphvacmxz"
+
+[functions.generate-project]
+verify_jwt = false
+
+[functions.validate-project]
+verify_jwt = false
+
+[functions.project-chat]
+verify_jwt = false
