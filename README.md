@@ -2,7 +2,7 @@
 
 > AI-powered project planning and validation platform that transforms your ideas into actionable development blueprints.
 
-![ProjectForge AI](https://img.shields.io/badge/ProjectForge-AI%20Powered-6366f1?style=for-the-badge)
+![ProjectGenius AI](https://img.shields.io/badge/ProjectGenius-AI%20Powered-6366f1?style=for-the-badge)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
@@ -39,6 +39,20 @@ Keep track of all your project analyses:
 - **Persistent Storage** - Never lose your project insights
 - **Easy Access** - Quick retrieval of past analyses
 - **Progress Tracking** - See how your ideas evolve over time
+
+### 🗺️ Smart Roadmap Generator
+Create actionable implementation timelines:
+- **Week-by-Week Planning** - Structured timeline based on your availability
+- **Milestone Tracking** - Clear goals with deliverables for each phase
+- **Task Prioritization** - Categorized tasks with effort estimates
+- **Customizable Parameters** - Adjust for team size, experience level, and hours per week
+
+### 📤 Shareable Project Links
+Share your project analyses with the world:
+- **Public URLs** - Generate unique shareable links for any project
+- **Social Sharing** - One-click sharing to LinkedIn, Twitter, and WhatsApp
+- **View Analytics** - Track how many people viewed your shared projects
+- **Professional Preview Cards** - Rich previews when shared on social platforms
 
 ### 📄 Export & Share
 Share your project plans professionally:
